@@ -1,0 +1,1 @@
+{"run_id": "6e30a8b11080", "job_id": "ANL-6E30A8B1", "user_id": "503a045e-0c14-49c4-a17c-9a45f97b6fb5", "repro_outcome": "reproduced", "script_sha256": "c38fd4b8082a77f68008b126e7d2d8e7b3684ab73a4539f9c455dce35304a902", "image": "coding-agent-worker:core", "created_at": 1797924862.230207}
